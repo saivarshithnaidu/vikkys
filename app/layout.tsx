@@ -20,6 +20,7 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://vikkyscafe.vercel.app"),
   title: "Vikky's Gardens | Premium Café & Restaurant in Bangalore",
   description: "Experience the fine editorial blend of nature & gastronomy at Vikky's Gardens. Explore our curated signature coffee, wood-fired pizzas, cheesecakes and tiramisu.",
   keywords: ["Vikky's Gardens", "café Bangalore", "restaurant", "coffee", "pizza", "cheesecake", "tiramisu", "best café"],
